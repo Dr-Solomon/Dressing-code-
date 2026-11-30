@@ -1,0 +1,2507 @@
+Based on MOH Dress code 
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eka Kotebe Hospital — Professional Dressing Code Poster Directory &amp; Printable Poster Generator</title>
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & THEME VARIABLES (LIGHT & DARK MODES)
+       ========================================================================= */
+    :root {
+      --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+      --bg-gradient: radial-gradient(circle at 12% 10%, #e0f2fe 0%, transparent 45%),
+                     radial-gradient(circle at 88% 18%, #ede9fe 0%, transparent 45%),
+                     radial-gradient(circle at 50% 95%, #dcfce7 0%, transparent 50%),
+                     #f1f5f9;
+      --glass-bg: rgba(255, 255, 255, 0.78);
+      --glass-bg-strong: rgba(255, 255, 255, 0.95);
+      --glass-border: rgba(255, 255, 255, 0.92);
+      --glass-stroke: rgba(15, 23, 42, 0.09);
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --text-muted: #64748b;
+
+      --shadow-3d: 0 14px 30px -10px rgba(15, 23, 42, 0.12),
+                   0 4px 10px -3px rgba(15, 23, 42, 0.06),
+                   inset 0 1px 0 0 rgba(255, 255, 255, 0.96);
+      --shadow-3d-hover: 0 22px 42px -12px rgba(15, 23, 42, 0.18),
+                         0 8px 16px -4px rgba(15, 23, 42, 0.09),
+                         inset 0 1px 0 0 rgba(255, 255, 255, 1);
+
+      --neu-inward-bg: #e6ecf3;
+      --neu-inward-shadow: inset 4px 4px 9px rgba(15, 23, 42, 0.12),
+                           inset -4px -4px 9px rgba(255, 255, 255, 0.92);
+
+      --btn-bg: rgba(255, 255, 255, 0.9);
+      --btn-border: rgba(15, 23, 42, 0.13);
+      --btn-shadow: 0 4px 10px rgba(15, 23, 42, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.94);
+      --accent: #0284c7;
+      --accent-hover: #0369a1;
+      --accent-contrast: #ffffff;
+      --badge-bg: rgba(2, 132, 199, 0.12);
+      --badge-text: #0369a1;
+      --toast-bg: #0f172a;
+      --toast-text: #f8fafc;
+      --status-bg: rgba(16, 185, 129, 0.12);
+      --status-text: #065f46;
+      --status-border: rgba(16, 185, 129, 0.28);
+    }
+
+    html[data-theme="dark"] {
+      --bg-gradient: radial-gradient(circle at 12% 10%, rgba(14, 165, 233, 0.18) 0%, transparent 45%),
+                     radial-gradient(circle at 88% 18%, rgba(139, 92, 246, 0.16) 0%, transparent 45%),
+                     radial-gradient(circle at 50% 95%, rgba(16, 185, 129, 0.14) 0%, transparent 50%),
+                     #070d19;
+      --glass-bg: rgba(15, 23, 42, 0.72);
+      --glass-bg-strong: rgba(15, 23, 42, 0.94);
+      --glass-border: rgba(255, 255, 255, 0.13);
+      --glass-stroke: rgba(255, 255, 255, 0.09);
+      --text-primary: #f8fafc;
+      --text-secondary: #cbd5e1;
+      --text-muted: #94a3b8;
+
+      --shadow-3d: 0 16px 34px -10px rgba(0, 0, 0, 0.55),
+                   0 4px 12px -3px rgba(0, 0, 0, 0.4),
+                   inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+      --shadow-3d-hover: 0 24px 46px -12px rgba(0, 0, 0, 0.72),
+                         0 10px 20px -4px rgba(0, 0, 0, 0.5),
+                         inset 0 1px 0 0 rgba(255, 255, 255, 0.18);
+
+      --neu-inward-bg: #0b1222;
+      --neu-inward-shadow: inset 5px 5px 11px rgba(2, 6, 23, 0.85),
+                           inset -4px -4px 9px rgba(30, 41, 59, 0.38);
+
+      --btn-bg: rgba(30, 41, 59, 0.82);
+      --btn-border: rgba(255, 255, 255, 0.15);
+      --btn-shadow: 0 4px 12px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      --accent: #38bdf8;
+      --accent-hover: #0ea5e9;
+      --accent-contrast: #082f49;
+      --badge-bg: rgba(56, 189, 248, 0.16);
+      --badge-text: #7dd3fc;
+      --toast-bg: #f8fafc;
+      --toast-text: #0f172a;
+      --status-bg: rgba(16, 185, 129, 0.16);
+      --status-text: #6ee7b7;
+      --status-border: rgba(16, 185, 129, 0.32);
+    }
+
+    /* =========================================================================
+       2. RESET & BASE STYLES
+       ========================================================================= */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      font-family: var(--font-sans);
+      color: var(--text-primary);
+      background: var(--bg-gradient);
+      background-attachment: fixed;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.3s ease, color 0.2s ease;
+    }
+
+    .app-shell {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 1.25rem 1rem 4rem;
+    }
+
+    @media (min-width: 640px) {
+      .app-shell {
+        padding: 2rem 1.5rem 4.5rem;
+      }
+    }
+
+    /* =========================================================================
+       3. GLASS PANELS & TACTILE BUTTONS
+       ========================================================================= */
+    .glass-panel {
+      background: var(--glass-bg);
+      backdrop-filter: blur(18px) saturate(140%);
+      -webkit-backdrop-filter: blur(18px) saturate(140%);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--shadow-3d);
+      border-radius: 24px;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, background 0.25s ease;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-height: 42px;
+      padding: 0.55rem 1rem;
+      border-radius: 14px;
+      border: 1px solid var(--btn-border);
+      background: var(--btn-bg);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.86rem;
+      font-weight: 600;
+      box-shadow: var(--btn-shadow);
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 7px 15px rgba(15, 23, 42, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+      color: var(--accent-contrast);
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.3);
+    }
+
+    .btn-sm {
+      min-height: 38px;
+      padding: 0.45rem 0.8rem;
+      font-size: 0.82rem;
+      border-radius: 12px;
+    }
+
+    /* =========================================================================
+       4. HEADER, STATUS BAR & CASE TEAM / UNIFORM SVG LEGEND
+       ========================================================================= */
+    .header-card {
+      padding: 1.4rem;
+      margin-bottom: 1.5rem;
+    }
+
+    @media (min-width: 768px) {
+      .header-card {
+        padding: 2rem;
+      }
+    }
+
+    .header-top {
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 900px) {
+      .header-top {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+      }
+    }
+
+    .eyebrow-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .brand-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      background: var(--status-bg);
+      color: var(--status-text);
+      border: 1px solid var(--status-border);
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .header-title {
+      margin: 0;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    @media (min-width: 768px) {
+      .header-title {
+        font-size: 1.95rem;
+      }
+    }
+
+    .header-subtitle {
+      margin: 0.5rem 0 0;
+      max-width: 820px;
+      color: var(--text-secondary);
+      font-size: 0.94rem;
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      flex-shrink: 0;
+    }
+
+    .legend-section {
+      margin-top: 1.5rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--glass-stroke);
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+
+    .legend-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .legend-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .legend-hint {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .legend-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(235px, 1fr));
+      gap: 0.65rem;
+    }
+
+    .legend-pill {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.6rem 0.75rem;
+      border-radius: 15px;
+      background: var(--glass-bg-strong);
+      border: 1px solid var(--glass-stroke);
+      cursor: pointer;
+      text-align: left;
+      color: var(--text-primary);
+      font-family: inherit;
+      transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+    }
+
+    .legend-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--btn-shadow);
+      border-color: var(--accent);
+    }
+
+    .legend-pill.selected {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.28);
+    }
+
+    .legend-icons-pair {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+      flex-shrink: 0;
+    }
+
+    .legend-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .legend-role {
+      font-size: 0.83rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .legend-colors {
+      font-size: 0.74rem;
+      color: var(--text-secondary);
+      line-height: 1.25;
+      margin-top: 0.12rem;
+    }
+
+    .dressing-svg {
+      display: inline-block;
+      flex-shrink: 0;
+      vertical-align: middle;
+    }
+
+    /* =========================================================================
+       5. SEARCH & DEPARTMENT FILTER CONTROLS
+       ========================================================================= */
+    .controls-panel {
+      padding: 1.25rem;
+      margin-bottom: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+
+    @media (min-width: 768px) {
+      .controls-panel {
+        padding: 1.5rem;
+      }
+    }
+
+    .search-row {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+
+    @media (min-width: 640px) {
+      .search-row {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    .neu-search-wrapper {
+      position: relative;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      background: var(--neu-inward-bg);
+      box-shadow: var(--neu-inward-shadow);
+      border-radius: 18px;
+      padding: 0.25rem 0.4rem 0.25rem 1rem;
+      border: 1px solid var(--glass-stroke);
+    }
+
+    .neu-search-icon {
+      color: var(--text-muted);
+      font-size: 1rem;
+      margin-right: 0.65rem;
+      user-select: none;
+    }
+
+    .neu-search-input {
+      width: 100%;
+      border: none;
+      background: transparent;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      padding: 0.7rem 0.4rem;
+      min-height: 44px;
+      outline: none;
+    }
+
+    .neu-search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .clear-search-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 0.4rem 0.65rem;
+      min-width: 36px;
+      min-height: 36px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .clear-search-btn:hover {
+      color: var(--text-primary);
+      background: rgba(148, 163, 184, 0.16);
+    }
+
+    .tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.55rem 0.95rem;
+      min-height: 42px;
+      border-radius: 14px;
+      border: 1px solid var(--btn-border);
+      background: var(--btn-bg);
+      color: var(--text-secondary);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .filter-tab:hover {
+      color: var(--text-primary);
+      transform: translateY(-1px);
+    }
+
+    .filter-tab.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent-hover));
+      color: var(--accent-contrast);
+      border-color: transparent;
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.28);
+    }
+
+    .tab-count {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      padding: 0.12rem 0.45rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.08);
+    }
+
+    .filter-tab.active .tab-count {
+      background: rgba(255, 255, 255, 0.25);
+    }
+
+    .results-meta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+
+    /* =========================================================================
+       6. CATEGORY SECTIONS & SERVICE UNIT CARDS
+       ========================================================================= */
+    .category-section {
+      margin-bottom: 2.25rem;
+    }
+
+    .category-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      padding: 0 0.25rem;
+    }
+
+    .category-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+    }
+
+    .category-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 5px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    .category-title {
+      margin: 0;
+      font-size: 1.2rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+    }
+
+    .category-badge {
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-stroke);
+      padding: 0.2rem 0.6rem;
+      border-radius: 999px;
+    }
+
+    .units-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.15rem;
+    }
+
+    @media (min-width: 640px) {
+      .units-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1080px) {
+      .units-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .unit-card {
+      padding: 1.3rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .unit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-3d-hover);
+    }
+
+    .unit-card.highlighted-unit {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-3d-hover), 0 0 0 2px rgba(2, 132, 199, 0.24);
+    }
+
+    .unit-card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.65rem;
+    }
+
+    .unit-code {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 0.25rem 0.6rem;
+      border-radius: 9px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      white-space: nowrap;
+    }
+
+    .unit-cat-tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    .unit-name {
+      margin: 0.35rem 0 0;
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .roles-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .role-row {
+      padding: 0.72rem 0.82rem;
+      border-radius: 14px;
+      background: var(--glass-bg-strong);
+      border: 1px solid var(--glass-stroke);
+      display: flex;
+      flex-direction: column;
+      gap: 0.52rem;
+    }
+
+    .role-header {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .role-title {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .uniform-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      padding-left: 0.2rem;
+    }
+
+    .uniform-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.3rem 0.68rem;
+      border-radius: 999px;
+      font-size: 0.79rem;
+      font-weight: 600;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-stroke);
+      color: var(--text-primary);
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 0.55rem;
+      padding-top: 0.35rem;
+      border-top: 1px solid var(--glass-stroke);
+    }
+
+    .card-actions .btn {
+      flex: 1;
+    }
+
+    .empty-state {
+      padding: 3rem 1.5rem;
+      text-align: center;
+    }
+
+    .empty-state h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.2rem;
+    }
+
+    .empty-state p {
+      margin: 0 0 1.2rem;
+      color: var(--text-secondary);
+    }
+
+    /* =========================================================================
+       7. POSTER MODAL & PRINTABLE POSTER LAYOUT
+       ========================================================================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(2, 6, 23, 0.68);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+      overflow-y: auto;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 780px;
+      max-height: 92vh;
+      overflow-y: auto;
+      padding: 1.5rem;
+      background: var(--glass-bg-strong);
+      border: 1px solid var(--glass-border);
+      border-radius: 24px;
+      box-shadow: var(--shadow-3d-hover);
+      color: var(--text-primary);
+    }
+
+    .modal-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .modal-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 800;
+    }
+
+    .modal-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .poster-sheet {
+      background: #ffffff;
+      color: #0f172a;
+      border: 3px solid #0f172a;
+      border-radius: 16px;
+      padding: 1.85rem;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    }
+
+    .poster-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      border-bottom: 3px solid #0f172a;
+      padding-bottom: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .poster-hospital {
+      font-size: 0.85rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #0369a1;
+    }
+
+    .poster-heading {
+      margin: 0.25rem 0 0;
+      font-size: 1.9rem;
+      font-weight: 900;
+      line-height: 1.15;
+      color: #0f172a;
+    }
+
+    .poster-sub {
+      margin: 0.35rem 0 0;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .poster-code-box {
+      font-family: var(--font-mono);
+      font-size: 0.95rem;
+      font-weight: 800;
+      padding: 0.45rem 0.85rem;
+      border: 2px solid #0f172a;
+      border-radius: 10px;
+      background: #f8fafc;
+      color: #0f172a;
+      white-space: nowrap;
+    }
+
+    .poster-roles-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    @media (min-width: 600px) {
+      .poster-roles-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .poster-role-card {
+      border: 2px solid #cbd5e1;
+      border-radius: 12px;
+      padding: 1rem;
+      background: #f8fafc;
+    }
+
+    .poster-role-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 0.65rem;
+      color: #0f172a;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .poster-item-line {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: 0.45rem;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #1e293b;
+    }
+
+    .poster-footer {
+      border-top: 2px dashed #94a3b8;
+      padding-top: 0.85rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    #batchPrintArea {
+      display: none;
+    }
+
+    /* =========================================================================
+       8. TOAST NOTIFICATION
+       ========================================================================= */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(24px);
+      background: var(--toast-bg);
+      color: var(--toast-text);
+      padding: 0.7rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+      opacity: 0;
+      pointer-events: none;
+      z-index: 2000;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* =========================================================================
+       9. PRINT STYLESHEET (@media print)
+       ========================================================================= */
+    @media print {
+      @page {
+        size: auto;
+        margin: 12mm;
+      }
+
+      body {
+        background: #ffffff !important;
+        color: #0f172a !important;
+      }
+
+      .app-shell,
+      .toast {
+        display: none !important;
+      }
+
+      body.printing-modal .modal-backdrop {
+        display: block !important;
+        position: static !important;
+        background: #ffffff !important;
+        padding: 0 !important;
+      }
+
+      body.printing-modal .modal-toolbar {
+        display: none !important;
+      }
+
+      body.printing-modal .modal-dialog {
+        max-height: none !important;
+        max-width: 100% !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+      }
+
+      body.printing-modal .poster-sheet {
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+
+      body.printing-batch #batchPrintArea {
+        display: block !important;
+      }
+
+      body.printing-batch .poster-sheet {
+        box-shadow: none !important;
+        page-break-after: always;
+        break-after: page;
+        margin-bottom: 0;
+      }
+
+      body.printing-batch .poster-sheet:last-child {
+        page-break-after: auto;
+        break-after: auto;
+      }
+
+      .dressing-svg,
+      .dressing-svg * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header, Status Bar & Case Team / Uniform SVG Legend -->
+    <header class="glass-panel header-card">
+      <div class="header-top">
+        <div>
+          <div class="eyebrow-row">
+            <span class="brand-eyebrow">Eka Kotebe Hospital &bull; Service Unit Dressing Code Standard</span>
+            <span class="status-pill" id="appStatusBar">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="appStatusText">Ready &bull; 29 Service Units</span>
+            </span>
+          </div>
+          <h1 class="header-title">Eka Kotebe Hospital — Professional Dressing Code Poster Directory &amp; Printable Poster Generator</h1>
+          <p class="header-subtitle">
+            Standardized dressing code assignments across all 29 service units and 5 departments, pairing short-sleeve scrub icons and long-sleeve gown icons for physicians with short-sleeve scrub icons for case teams, poster text copy, and printable poster sheets.
+          </p>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn btn-primary" id="printAllFilteredBtn" title="Print posters for all currently matching service units">
+            <span>Print All Filtered</span>
+          </button>
+          <button type="button" class="btn" id="themeToggleBtn" aria-label="Toggle light and dark theme">
+            <span id="themeIcon" aria-hidden="true">&#9789;</span>
+            <span id="themeLabel">Dark Mode</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Interactive Case Team & Uniform SVG Legend -->
+      <div class="legend-section">
+        <div>
+          <div class="legend-header">
+            <span class="legend-label">Case Team &amp; Uniform SVG Legend</span>
+            <span class="legend-hint">Click any case team to filter or highlight matching service units</span>
+          </div>
+          <div class="legend-grid" id="caseTeamLegendGrid"></div>
+        </div>
+        <div>
+          <div class="legend-header">
+            <span class="legend-label">Scrub Color &amp; Gown Icon Reference</span>
+            <span class="legend-hint">Short-sleeve scrub icons with long-sleeve gown icon for physicians</span>
+          </div>
+          <div class="legend-grid" id="colorLegendGrid"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Search & Department Filter Controls -->
+    <section class="glass-panel controls-panel" aria-label="Filter and search service units">
+      <div class="search-row">
+        <div class="neu-search-wrapper">
+          <span class="neu-search-icon" aria-hidden="true">&#128269;</span>
+          <input
+            type="search"
+            id="searchInput"
+            class="neu-search-input"
+            placeholder="Search by service unit, unit code, department, case team, or scrub color (e.g., Scrub Silver, Scrub Burgundy)..."
+            autocomplete="off"
+          />
+          <button type="button" class="clear-search-btn" id="clearSearchBtn" title="Clear search" aria-label="Clear search">&times;</button>
+        </div>
+        <button type="button" class="btn btn-sm" id="resetFiltersBtn">Reset Filters</button>
+      </div>
+
+      <div class="tabs-bar" id="categoryTabs" role="tablist" aria-label="Service unit categories"></div>
+
+      <div class="results-meta">
+        <span id="resultsCountText">Showing 29 of 29 service units</span>
+        <span id="activeFilterSummary">Department: All Units</span>
+      </div>
+    </section>
+
+    <!-- Main Service Unit Directory -->
+    <main id="directoryContainer"></main>
+  </div>
+
+  <!-- Printable Poster Preview Modal -->
+  <div class="modal-backdrop" id="posterModal" role="dialog" aria-modal="true" aria-labelledby="posterModalTitle">
+    <div class="modal-dialog">
+      <div class="modal-toolbar">
+        <h2 class="modal-title" id="posterModalTitle">Poster Preview</h2>
+        <div class="modal-btns">
+          <button type="button" class="btn btn-sm" id="modalCopyTextBtn">Copy Poster Text</button>
+          <button type="button" class="btn btn-sm btn-primary" id="modalPrintBtn">Print Poster</button>
+          <button type="button" class="btn btn-sm" id="closeModalBtn" aria-label="Close modal">Close</button>
+        </div>
+      </div>
+      <div id="posterModalBody"></div>
+    </div>
+  </div>
+
+  <!-- Batch Print Container -->
+  <div id="batchPrintArea" aria-hidden="true"></div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================================
+         1. SCRUB COLORS, CASE TEAM LEGEND & ALL 29 SERVICE UNITS
+         ===================================================================== */
+      const SCRUB_COLORS = [
+        { label: "Scrub Silver", hex: "#C0C0C0", note: "OPD, Ward & Psych Emergency Scrub" },
+        { label: "Scrub Sky Blue", hex: "#87CEEB", note: "OPD & Ward Nursing Scrub" },
+        { label: "Scrub Purple", hex: "#800080", note: "Midwifery Scrub" },
+        { label: "Scrub Blue Black", hex: "#0B132B", note: "Psychiatry & Support Scrub" },
+        { label: "Scrub Burgundy", hex: "#800020", note: "Emergency Scrub" },
+        { label: "Scrub Green", hex: "#008000", note: "Critical Care & OR Scrub" }
+      ];
+
+      const CASE_TEAM_LEGEND = [
+        {
+          team: "Physician",
+          summary: "Short-sleeve scrub + long-sleeve gown",
+          scrubLabel: "Scrub Silver",
+          hex: "#C0C0C0",
+          hasGown: true
+        },
+        {
+          team: "Nurse",
+          summary: "Scrub Sky Blue, Scrub Blue Black, Scrub Burgundy, Scrub Green",
+          scrubLabel: "Scrub Sky Blue",
+          hex: "#87CEEB",
+          hasGown: false
+        },
+        {
+          team: "Midwife",
+          summary: "Scrub Purple, Scrub Green",
+          scrubLabel: "Scrub Purple",
+          hex: "#800080",
+          hasGown: false
+        },
+        {
+          team: "Psychiatry Professional",
+          summary: "Scrub Blue Black",
+          scrubLabel: "Scrub Blue Black",
+          hex: "#0B132B",
+          hasGown: false
+        },
+        {
+          team: "Lab",
+          summary: "Scrub Blue Black",
+          scrubLabel: "Scrub Blue Black",
+          hex: "#0B132B",
+          hasGown: false
+        },
+        {
+          team: "Pharmacy",
+          summary: "Scrub Blue Black",
+          scrubLabel: "Scrub Blue Black",
+          hex: "#0B132B",
+          hasGown: false
+        },
+        {
+          team: "Anesthesia",
+          summary: "Scrub Blue Black",
+          scrubLabel: "Scrub Blue Black",
+          hex: "#0B132B",
+          hasGown: false
+        }
+      ];
+
+      const CATEGORIES = [
+        { id: "All Units", label: "All Units", codePrefix: "ALL", accent: "#0284c7" },
+        { id: "OPDs", label: "OPDs (Outpatient Departments)", codePrefix: "OPD", accent: "#2563eb" },
+        { id: "Wards", label: "Wards", codePrefix: "WRD", accent: "#0ea5e9" },
+        { id: "Emergency Units", label: "Emergency Units", codePrefix: "EMR", accent: "#dc2626" },
+        { id: "Critical Care & Surgical", label: "Critical Care & Surgical", codePrefix: "CCU", accent: "#16a34a" },
+        { id: "Support Services", label: "Support Services", codePrefix: "SUP", accent: "#475569" }
+      ];
+
+      const SERVICE_UNITS = [
+        // 1. OPDs (Outpatient Departments) [OPD] — 8 units
+        {
+          id: "OPD-MED",
+          name: "MEDICAL OPD",
+          code: "OPD-MED",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-PED",
+          name: "PEDIATRICS OPD",
+          code: "OPD-PED",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-GYN",
+          name: "GYN/OBS OPD",
+          code: "OPD-GYN",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-SUR",
+          name: "SURGICAL OPD",
+          code: "OPD-SUR",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-PSY",
+          name: "PSYCHIATRY OPD",
+          code: "OPD-PSY",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false },
+            { team: "Psychiatry Professional", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-OPH",
+          name: "OPHTHALMOLOGY OPD",
+          code: "OPD-OPH",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-DER",
+          name: "DERMATOLOGY OPD",
+          code: "OPD-DER",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "OPD-DEN",
+          name: "DENTAL OPD",
+          code: "OPD-DEN",
+          category: "OPDs",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+
+        // 2. Wards [WRD] — 8 units
+        {
+          id: "WRD-MED",
+          name: "MEDICAL WARD",
+          code: "WRD-MED",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-PED",
+          name: "PEDIATRICS WARD",
+          code: "WRD-PED",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-LBR",
+          name: "LABOR WARD",
+          code: "WRD-LBR",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-MAT",
+          name: "MATERNITY WARD",
+          code: "WRD-MAT",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-SUR",
+          name: "SURGICAL WARD",
+          code: "WRD-SUR",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-PSY-M",
+          name: "PSYCHIATRY MALE WARD",
+          code: "WRD-PSY-M",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-PSY-F",
+          name: "PSYCHIATRY FEMALE WARD",
+          code: "WRD-PSY-F",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "WRD-PSY-SUB",
+          name: "PSYCHIATRY SUBSTANCE WARD",
+          code: "WRD-PSY-SUB",
+          category: "Wards",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+
+        // 3. Emergency Units [EMR] — 6 units
+        {
+          id: "EMR-ADT",
+          name: "ADULT EMERGENCY",
+          code: "EMR-ADT",
+          category: "Emergency Units",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: false }
+          ]
+        },
+        {
+          id: "EMR-ETAT",
+          name: "ETAT",
+          code: "EMR-ETAT",
+          category: "Emergency Units",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: false }
+          ]
+        },
+        {
+          id: "EMR-GYN",
+          name: "GYN/OBS EMERGENCY",
+          code: "EMR-GYN",
+          category: "Emergency Units",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
+          ]
+        },
+        {
+          id: "EMR-PSY",
+          name: "PSYCHIATRY EMERGENCY",
+          code: "EMR-PSY",
+          category: "Emergency Units",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false },
+            { team: "Psychiatry Professional", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "EMR-PSY-M",
+          name: "PSYCHIATRY MALE EMERGENCY WARD",
+          code: "EMR-PSY-M",
+          category: "Emergency Units",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "EMR-PSY-F",
+          name: "PSYCHIATRY FEMALE EMERGENCY WARD",
+          code: "EMR-PSY-F",
+          category: "Emergency Units",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false },
+            { team: "Psychiatry Professional", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+
+        // 4. Critical Care & Surgical [CCU] — 4 units
+        {
+          id: "CCU-AICU",
+          name: "ADULT ICU",
+          code: "CCU-AICU",
+          category: "Critical Care & Surgical",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
+          ]
+        },
+        {
+          id: "CCU-PICU",
+          name: "PICU",
+          code: "CCU-PICU",
+          category: "Critical Care & Surgical",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
+          ]
+        },
+        {
+          id: "CCU-NICU",
+          name: "NICU",
+          code: "CCU-NICU",
+          category: "Critical Care & Surgical",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
+          ]
+        },
+        {
+          id: "CCU-OR",
+          name: "OR (Operating Room)",
+          code: "CCU-OR",
+          category: "Critical Care & Surgical",
+          roles: [
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false },
+            { team: "Midwife", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
+          ]
+        },
+
+        // 5. Support Services [SUP] — 3 units
+        {
+          id: "SUP-LAB",
+          name: "LABORATORY",
+          code: "SUP-LAB",
+          category: "Support Services",
+          roles: [
+            { team: "Lab", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "SUP-PHM",
+          name: "PHARMACY",
+          code: "SUP-PHM",
+          category: "Support Services",
+          roles: [
+            { team: "Pharmacy", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        },
+        {
+          id: "SUP-ANE",
+          name: "ANESTHESIA",
+          code: "SUP-ANE",
+          category: "Support Services",
+          roles: [
+            { team: "Anesthesia", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+          ]
+        }
+      ];
+
+      /* =====================================================================
+         2. INLINE SVG ICON BUILDERS (SHORT-SLEEVE SCRUBS & LONG-SLEEVE GOWN)
+         ===================================================================== */
+      function createSvgElement(tag, attrs) {
+        const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
+        if (attrs) {
+          Object.keys(attrs).forEach((key) => {
+            node.setAttribute(key, String(attrs[key]));
+          });
+        }
+        return node;
+      }
+
+      /**
+       * Creates a short-sleeve scrub SVG icon colored in the assigned scrub color
+       * with a case-team emblem mark.
+       */
+      function createShortSleeveScrubSvg(teamName, hexColor, sizePx) {
+        const px = sizePx || 24;
+        const fill = hexColor || "#87CEEB";
+        const upper = fill.toUpperCase();
+        const isDark = upper === "#0B132B" || upper === "#800020" || upper === "#800080" || upper === "#008000";
+        const detailStroke = isDark ? "#f8fafc" : "#0f172a";
+
+        const svg = createSvgElement("svg", {
+          width: px,
+          height: px,
+          viewBox: "0 0 28 28",
+          "aria-hidden": "true"
+        });
+        svg.classList.add("dressing-svg");
+
+        // Short-sleeve scrub top body
+        svg.appendChild(createSvgElement("path", {
+          d: "M10.5 4.5h7l5.8 3.2-2.2 4.3-2.6-1.5V23.5H9.5V10.5L6.9 12 4.7 7.7l5.8-3.2z",
+          fill: fill,
+          stroke: "#0f172a",
+          "stroke-width": "1.6",
+          "stroke-linejoin": "round"
+        }));
+
+        // V-neck collar
+        svg.appendChild(createSvgElement("polyline", {
+          points: "11.2,4.8 14,9.2 16.8,4.8",
+          fill: "none",
+          stroke: detailStroke,
+          "stroke-width": "1.4",
+          "stroke-linecap": "round",
+          "stroke-linejoin": "round"
+        }));
+
+        // Short sleeve hem lines
+        svg.appendChild(createSvgElement("line", {
+          x1: "5.7",
+          y1: "7.3",
+          x2: "7.8",
+          y2: "11.5",
+          stroke: detailStroke,
+          "stroke-width": "1.3",
+          "stroke-linecap": "round"
+        }));
+        svg.appendChild(createSvgElement("line", {
+          x1: "22.3",
+          y1: "7.3",
+          x2: "20.2",
+          y2: "11.5",
+          stroke: detailStroke,
+          "stroke-width": "1.3",
+          "stroke-linecap": "round"
+        }));
+
+        const key = String(teamName || "").toLowerCase();
+        if (key.includes("physician")) {
+          // Stethoscope / medical badge on physician scrub
+          svg.appendChild(createSvgElement("circle", {
+            cx: "14",
+            cy: "15.8",
+            r: "2.2",
+            fill: "#ffffff",
+            stroke: "#0f172a",
+            "stroke-width": "0.9"
+          }));
+        } else if (key.includes("nurse")) {
+          svg.appendChild(createSvgElement("path", {
+            d: "M13.2 13.5h1.6v1.7h1.7v1.6h-1.7v1.7h-1.6v-1.7h-1.7v-1.6h1.7v-1.7z",
+            fill: "#ffffff",
+            stroke: "#0f172a",
+            "stroke-width": "0.8"
+          }));
+        } else if (key.includes("midwife")) {
+          svg.appendChild(createSvgElement("path", {
+            d: "M14 18.4s-2.6-1.7-2.6-3.4a1.4 1.4 0 0 1 2.6-.8 1.4 1.4 0 0 1 2.6.8c0 1.7-2.6 3.4-2.6 3.4z",
+            fill: "#ffffff",
+            stroke: "#0f172a",
+            "stroke-width": "0.8"
+          }));
+        } else if (key.includes("psychiatry")) {
+          svg.appendChild(createSvgElement("circle", {
+            cx: "14",
+            cy: "15.8",
+            r: "2.1",
+            fill: "#ffffff",
+            stroke: "#0f172a",
+            "stroke-width": "0.85"
+          }));
+        } else if (key.includes("lab")) {
+          svg.appendChild(createSvgElement("polygon", {
+            points: "14,13.5 11.7,18.2 16.3,18.2",
+            fill: "#ffffff",
+            stroke: "#0f172a",
+            "stroke-width": "0.85"
+          }));
+        } else if (key.includes("pharmacy")) {
+          svg.appendChild(createSvgElement("rect", {
+            x: "11.5",
+            y: "14.5",
+            width: "5",
+            height: "2.6",
+            rx: "1.3",
+            fill: "#ffffff",
+            stroke: "#0f172a",
+            "stroke-width": "0.85"
+          }));
+        } else {
+          svg.appendChild(createSvgElement("polyline", {
+            points: "11.2,16 12.8,16 13.7,13.8 14.6,18 15.5,16 16.8,16",
+            fill: "none",
+            stroke: "#ffffff",
+            "stroke-width": "1.25",
+            "stroke-linecap": "round",
+            "stroke-linejoin": "round"
+          }));
+        }
+
+        return svg;
+      }
+
+      /**
+       * Creates a distinct long-sleeve gown SVG icon with full-length sleeves
+       * extending down to wrist cuffs, lapel collar, and chest pocket detail.
+       */
+      function createLongSleeveGownSvg(sizePx) {
+        const px = sizePx || 24;
+        const svg = createSvgElement("svg", {
+          width: px,
+          height: px,
+          viewBox: "0 0 28 28",
+          "aria-hidden": "true"
+        });
+        svg.classList.add("dressing-svg");
+
+        // Long-sleeve gown body extending down to wrist cuffs
+        svg.appendChild(createSvgElement("path", {
+          d: "M10.2 3.5h7.6l1.8 3.2 2.9 14.7-2.7.7-2.6-12.1-.2 16.2h-6l-.2-16.2-2.6 12.1-2.7-.7L8.4 6.7l1.8-3.2z",
+          fill: "#f8fafc",
+          stroke: "#0f172a",
+          "stroke-width": "1.6",
+          "stroke-linejoin": "round"
+        }));
+
+        // Lapel collar triangles
+        svg.appendChild(createSvgElement("polygon", {
+          points: "10.6,3.8 14,9.8 11.4,11.2",
+          fill: "#e2e8f0",
+          stroke: "#0f172a",
+          "stroke-width": "1.1",
+          "stroke-linejoin": "round"
+        }));
+        svg.appendChild(createSvgElement("polygon", {
+          points: "17.4,3.8 14,9.8 16.6,11.2",
+          fill: "#e2e8f0",
+          stroke: "#0f172a",
+          "stroke-width": "1.1",
+          "stroke-linejoin": "round"
+        }));
+
+        // Center front opening seam
+        svg.appendChild(createSvgElement("line", {
+          x1: "14",
+          y1: "9.8",
+          x2: "14",
+          y2: "25",
+          stroke: "#0f172a",
+          "stroke-width": "1.15"
+        }));
+
+        // Left chest pocket detail
+        svg.appendChild(createSvgElement("rect", {
+          x: "15.2",
+          y: "13.2",
+          width: "2.4",
+          height: "2.6",
+          rx: "0.4",
+          fill: "#ffffff",
+          stroke: "#0f172a",
+          "stroke-width": "1.05"
+        }));
+
+        // Wrist cuffs on long sleeves
+        svg.appendChild(createSvgElement("line", {
+          x1: "5.2",
+          y1: "20.8",
+          x2: "7.9",
+          y2: "21.5",
+          stroke: "#0f172a",
+          "stroke-width": "1.6",
+          "stroke-linecap": "round"
+        }));
+        svg.appendChild(createSvgElement("line", {
+          x1: "20.1",
+          y1: "21.5",
+          x2: "22.8",
+          y2: "20.8",
+          stroke: "#0f172a",
+          "stroke-width": "1.6",
+          "stroke-linecap": "round"
+        }));
+
+        return svg;
+      }
+
+      /**
+       * Renders a container holding the appropriate SVG icon(s) for a role:
+       * Physicians get BOTH a short-sleeve scrub icon and a long-sleeve gown icon.
+       * Other case teams get their short-sleeve scrub icon.
+       */
+      function createRoleIconGroup(roleObj, sizePx) {
+        const wrap = document.createElement("span");
+        wrap.className = "legend-icons-pair";
+        const scrubIcon = createShortSleeveScrubSvg(
+          roleObj ? roleObj.team : "Nurse",
+          roleObj ? roleObj.hex : "#87CEEB",
+          sizePx
+        );
+        wrap.appendChild(scrubIcon);
+
+        if (roleObj && roleObj.hasGown) {
+          wrap.appendChild(createLongSleeveGownSvg(sizePx));
+        }
+        return wrap;
+      }
+
+      /* =====================================================================
+         3. STORAGE, APPLICATION STATE & DOM REFERENCES
+         ===================================================================== */
+      const STORAGE_KEYS = {
+        THEME: "eka_kotebe_poster_theme_v6",
+        CATEGORY: "eka_kotebe_poster_category_v6",
+        SEARCH: "eka_kotebe_poster_search_v6"
+      };
+
+      const state = {
+        theme: "light",
+        category: "All Units",
+        search: "",
+        activeModalUnitId: null
+      };
+
+      const dom = {};
+
+      function cacheDom() {
+        dom.html = document.documentElement;
+        dom.appStatusText = document.getElementById("appStatusText");
+        dom.caseTeamLegendGrid = document.getElementById("caseTeamLegendGrid");
+        dom.colorLegendGrid = document.getElementById("colorLegendGrid");
+        dom.searchInput = document.getElementById("searchInput");
+        dom.clearSearchBtn = document.getElementById("clearSearchBtn");
+        dom.resetFiltersBtn = document.getElementById("resetFiltersBtn");
+        dom.categoryTabs = document.getElementById("categoryTabs");
+        dom.resultsCountText = document.getElementById("resultsCountText");
+        dom.activeFilterSummary = document.getElementById("activeFilterSummary");
+        dom.directoryContainer = document.getElementById("directoryContainer");
+        dom.themeToggleBtn = document.getElementById("themeToggleBtn");
+        dom.themeIcon = document.getElementById("themeIcon");
+        dom.themeLabel = document.getElementById("themeLabel");
+        dom.printAllFilteredBtn = document.getElementById("printAllFilteredBtn");
+        dom.posterModal = document.getElementById("posterModal");
+        dom.posterModalTitle = document.getElementById("posterModalTitle");
+        dom.posterModalBody = document.getElementById("posterModalBody");
+        dom.modalCopyTextBtn = document.getElementById("modalCopyTextBtn");
+        dom.modalPrintBtn = document.getElementById("modalPrintBtn");
+        dom.closeModalBtn = document.getElementById("closeModalBtn");
+        dom.batchPrintArea = document.getElementById("batchPrintArea");
+        dom.toast = document.getElementById("toast");
+      }
+
+      function readStorage(key) {
+        try {
+          return window.localStorage ? window.localStorage.getItem(key) : null;
+        } catch (err) {
+          return null;
+        }
+      }
+
+      function writeStorage(key, value) {
+        try {
+          if (window.localStorage) {
+            window.localStorage.setItem(key, value);
+          }
+        } catch (err) {
+          // Ignore restricted/offline storage errors
+        }
+      }
+
+      function loadPersistedState() {
+        const savedTheme = readStorage(STORAGE_KEYS.THEME);
+        if (savedTheme === "dark" || savedTheme === "light") {
+          state.theme = savedTheme;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          state.theme = "dark";
+        }
+
+        const savedCategory = readStorage(STORAGE_KEYS.CATEGORY);
+        if (savedCategory && CATEGORIES.some((c) => c.id === savedCategory)) {
+          state.category = savedCategory;
+        }
+
+        const savedSearch = readStorage(STORAGE_KEYS.SEARCH);
+        if (typeof savedSearch === "string") {
+          state.search = savedSearch;
+        }
+      }
+
+      function savePersistedState() {
+        writeStorage(STORAGE_KEYS.THEME, state.theme);
+        writeStorage(STORAGE_KEYS.CATEGORY, state.category);
+        writeStorage(STORAGE_KEYS.SEARCH, state.search);
+      }
+
+      function applyTheme(nextTheme) {
+        state.theme = nextTheme === "dark" ? "dark" : "light";
+        if (dom.html) {
+          dom.html.setAttribute("data-theme", state.theme);
+        }
+        if (dom.themeIcon && dom.themeLabel) {
+          if (state.theme === "dark") {
+            dom.themeIcon.innerHTML = "&#9728;";
+            dom.themeLabel.textContent = "Light Mode";
+          } else {
+            dom.themeIcon.innerHTML = "&#9789;";
+            dom.themeLabel.textContent = "Dark Mode";
+          }
+        }
+        savePersistedState();
+      }
+
+      /* =====================================================================
+         4. TOAST & CLIPBOARD HELPERS
+         ===================================================================== */
+      let toastTimer = null;
+      function showToast(message) {
+        if (!dom.toast) return;
+        dom.toast.textContent = message;
+        dom.toast.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          dom.toast.classList.remove("show");
+        }, 2400);
+      }
+
+      function execCopyFallback(text) {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          const copied = document.execCommand("copy");
+          document.body.removeChild(ta);
+          return Boolean(copied);
+        } catch (err) {
+          return false;
+        }
+      }
+
+      function copyPosterText(text, successMsg) {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(text).then(
+            () => showToast(successMsg || "Copied poster text"),
+            () => {
+              if (execCopyFallback(text)) {
+                showToast(successMsg || "Copied poster text");
+              } else {
+                showToast("Copy unavailable in this browser environment");
+              }
+            }
+          );
+        } else if (execCopyFallback(text)) {
+          showToast(successMsg || "Copied poster text");
+        } else {
+          showToast("Copy unavailable in this browser environment");
+        }
+      }
+
+      /* =====================================================================
+         5. POSTER TEXT FORMATTER & FILTER LOGIC
+         ===================================================================== */
+      function formatPosterText(unit) {
+        const lines = [
+          `${unit.name} [${unit.code}]`,
+          `Department: ${unit.category}`,
+          "DRESSING CODE",
+          "Professional Dress Code",
+          ""
+        ];
+        unit.roles.forEach((r) => {
+          if (r.hasGown) {
+            lines.push(`- ${r.team}: ${r.scrubLabel} + ${r.gownLabel || "Gown"}`);
+          } else {
+            lines.push(`- ${r.team}: ${r.scrubLabel}`);
+          }
+        });
+        return lines.join("\n");
+      }
+
+      function getFilteredUnits() {
+        const q = state.search.trim().toLowerCase();
+        return SERVICE_UNITS.filter((unit) => {
+          const matchesCat = state.category === "All Units" || unit.category === state.category;
+          if (!matchesCat) return false;
+          if (!q) return true;
+
+          const haystack = [
+            unit.name,
+            unit.code,
+            unit.category,
+            ...unit.roles.flatMap((r) => [
+              r.team,
+              r.scrubLabel,
+              r.gownLabel || "",
+              r.hex
+            ])
+          ]
+            .join(" ")
+            .toLowerCase();
+
+          return haystack.includes(q);
+        });
+      }
+
+      /* =====================================================================
+         6. RENDERERS (LEGENDS, TABS, SERVICE UNIT CARDS, POSTER SHEET)
+         ===================================================================== */
+      function renderCaseTeamLegend() {
+        if (!dom.caseTeamLegendGrid) return;
+        dom.caseTeamLegendGrid.innerHTML = "";
+        const q = state.search.trim().toLowerCase();
+
+        CASE_TEAM_LEGEND.forEach((entry) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "legend-pill";
+          if (q && q === entry.team.toLowerCase()) {
+            btn.classList.add("selected");
+          }
+          btn.title = `Filter service units by ${entry.team}`;
+
+          btn.appendChild(createRoleIconGroup(entry, 24));
+
+          const textWrap = document.createElement("span");
+          textWrap.className = "legend-text";
+
+          const teamTitle = document.createElement("span");
+          teamTitle.className = "legend-role";
+          teamTitle.textContent = entry.team;
+
+          const teamSub = document.createElement("span");
+          teamSub.className = "legend-colors";
+          teamSub.textContent = entry.summary;
+
+          textWrap.appendChild(teamTitle);
+          textWrap.appendChild(teamSub);
+          btn.appendChild(textWrap);
+
+          btn.addEventListener("click", () => {
+            if (state.search.trim().toLowerCase() === entry.team.toLowerCase()) {
+              state.search = "";
+              showToast("Cleared case team filter");
+            } else {
+              state.search = entry.team;
+              showToast(`Filtered by case team: ${entry.team}`);
+            }
+            savePersistedState();
+            renderAll();
+          });
+
+          dom.caseTeamLegendGrid.appendChild(btn);
+        });
+      }
+
+      function renderColorLegend() {
+        if (!dom.colorLegendGrid) return;
+        dom.colorLegendGrid.innerHTML = "";
+        const q = state.search.trim().toLowerCase();
+
+        SCRUB_COLORS.forEach((sc) => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "legend-pill";
+          if (q && (q === sc.label.toLowerCase() || q === sc.hex.toLowerCase())) {
+            btn.classList.add("selected");
+          }
+          btn.title = `Filter service units by ${sc.label}`;
+
+          btn.appendChild(createShortSleeveScrubSvg("Nurse", sc.hex, 24));
+
+          const textWrap = document.createElement("span");
+          textWrap.className = "legend-text";
+
+          const titleEl = document.createElement("span");
+          titleEl.className = "legend-role";
+          titleEl.textContent = sc.label;
+
+          const noteEl = document.createElement("span");
+          noteEl.className = "legend-colors";
+          noteEl.textContent = sc.note;
+
+          textWrap.appendChild(titleEl);
+          textWrap.appendChild(noteEl);
+          btn.appendChild(textWrap);
+
+          btn.addEventListener("click", () => {
+            if (state.search.trim().toLowerCase() === sc.label.toLowerCase()) {
+              state.search = "";
+              showToast("Cleared scrub color filter");
+            } else {
+              state.search = sc.label;
+              showToast(`Filtered by ${sc.label}`);
+            }
+            savePersistedState();
+            renderAll();
+          });
+
+          dom.colorLegendGrid.appendChild(btn);
+        });
+
+        // Dedicated Long-Sleeve Gown reference pill
+        const gownBtn = document.createElement("button");
+        gownBtn.type = "button";
+        gownBtn.className = "legend-pill";
+        if (q === "physician") {
+          gownBtn.classList.add("selected");
+        }
+        gownBtn.title = "Filter service units with Physician Gown";
+
+        const pairWrap = document.createElement("span");
+        pairWrap.className = "legend-icons-pair";
+        pairWrap.appendChild(createShortSleeveScrubSvg("Physician", "#C0C0C0", 24));
+        pairWrap.appendChild(createLongSleeveGownSvg(24));
+        gownBtn.appendChild(pairWrap);
+
+        const gownText = document.createElement("span");
+        gownText.className = "legend-text";
+        const gownTitle = document.createElement("span");
+        gownTitle.className = "legend-role";
+        gownTitle.textContent = "Physician Gown";
+        const gownNote = document.createElement("span");
+        gownNote.className = "legend-colors";
+        gownNote.textContent = "Short-sleeve scrub + long-sleeve gown";
+        gownText.appendChild(gownTitle);
+        gownText.appendChild(gownNote);
+        gownBtn.appendChild(gownText);
+
+        gownBtn.addEventListener("click", () => {
+          if (state.search.trim().toLowerCase() === "physician") {
+            state.search = "";
+            showToast("Cleared Physician filter");
+          } else {
+            state.search = "Physician";
+            showToast("Filtered by Physician");
+          }
+          savePersistedState();
+          renderAll();
+        });
+
+        dom.colorLegendGrid.appendChild(gownBtn);
+      }
+
+      function renderCategoryTabs() {
+        if (!dom.categoryTabs) return;
+        dom.categoryTabs.innerHTML = "";
+        const q = state.search.trim().toLowerCase();
+
+        CATEGORIES.forEach((cat) => {
+          const tab = document.createElement("button");
+          tab.type = "button";
+          tab.role = "tab";
+          const isActive = state.category === cat.id;
+          tab.className = `filter-tab${isActive ? " active" : ""}`;
+          tab.setAttribute("aria-selected", String(isActive));
+
+          const count = SERVICE_UNITS.filter((u) => {
+            const catOk = cat.id === "All Units" || u.category === cat.id;
+            if (!catOk) return false;
+            if (!q) return true;
+            const hay = [
+              u.name,
+              u.code,
+              u.category,
+              ...u.roles.flatMap((r) => [r.team, r.scrubLabel, r.gownLabel || ""])
+            ]
+              .join(" ")
+              .toLowerCase();
+            return hay.includes(q);
+          }).length;
+
+          const labelSpan = document.createElement("span");
+          labelSpan.textContent = cat.id === "All Units" ? "All Units" : `${cat.label} [${cat.codePrefix}]`;
+
+          const countSpan = document.createElement("span");
+          countSpan.className = "tab-count";
+          countSpan.textContent = String(count);
+
+          tab.appendChild(labelSpan);
+          tab.appendChild(countSpan);
+
+          tab.addEventListener("click", () => {
+            state.category = cat.id;
+            savePersistedState();
+            renderAll();
+          });
+
+          dom.categoryTabs.appendChild(tab);
+        });
+      }
+
+      function buildUnitCard(unit, hasActiveFilter) {
+        const card = document.createElement("article");
+        card.className = hasActiveFilter ? "glass-panel unit-card highlighted-unit" : "glass-panel unit-card";
+
+        const topWrap = document.createElement("div");
+
+        const topMeta = document.createElement("div");
+        topMeta.className = "unit-card-top";
+
+        const codeBadge = document.createElement("span");
+        codeBadge.className = "unit-code";
+        codeBadge.textContent = unit.code;
+
+        const catTag = document.createElement("span");
+        catTag.className = "unit-cat-tag";
+        catTag.textContent = unit.category;
+
+        topMeta.appendChild(codeBadge);
+        topMeta.appendChild(catTag);
+
+        const title = document.createElement("h3");
+        title.className = "unit-name";
+        title.textContent = unit.name;
+
+        topWrap.appendChild(topMeta);
+        topWrap.appendChild(title);
+
+        const rolesList = document.createElement("div");
+        rolesList.className = "roles-list";
+
+        unit.roles.forEach((roleObj) => {
+          const row = document.createElement("div");
+          row.className = "role-row";
+
+          const header = document.createElement("div");
+          header.className = "role-header";
+          header.appendChild(createRoleIconGroup(roleObj, 22));
+
+          const roleName = document.createElement("span");
+          roleName.className = "role-title";
+          roleName.textContent = roleObj.team;
+          header.appendChild(roleName);
+
+          const badges = document.createElement("div");
+          badges.className = "uniform-badges";
+
+          const scrubTag = document.createElement("span");
+          scrubTag.className = "uniform-tag";
+          scrubTag.appendChild(createShortSleeveScrubSvg(roleObj.team, roleObj.hex, 18));
+          const scrubTxt = document.createElement("span");
+          scrubTxt.textContent = roleObj.scrubLabel;
+          scrubTag.appendChild(scrubTxt);
+          badges.appendChild(scrubTag);
+
+          if (roleObj.hasGown) {
+            const gownTag = document.createElement("span");
+            gownTag.className = "uniform-tag";
+            gownTag.appendChild(createLongSleeveGownSvg(18));
+            const gownTxt = document.createElement("span");
+            gownTxt.textContent = roleObj.gownLabel || "Gown";
+            gownTag.appendChild(gownTxt);
+            badges.appendChild(gownTag);
+          }
+
+          row.appendChild(header);
+          row.appendChild(badges);
+          rolesList.appendChild(row);
+        });
+
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+
+        const copyBtn = document.createElement("button");
+        copyBtn.type = "button";
+        copyBtn.className = "btn btn-sm";
+        copyBtn.textContent = "Copy Text";
+        copyBtn.addEventListener("click", () => {
+          copyPosterText(formatPosterText(unit), `Copied poster text for ${unit.name}`);
+        });
+
+        const previewBtn = document.createElement("button");
+        previewBtn.type = "button";
+        previewBtn.className = "btn btn-sm btn-primary";
+        previewBtn.textContent = "Preview Poster";
+        previewBtn.addEventListener("click", () => {
+          openPosterModal(unit.id);
+        });
+
+        actions.appendChild(copyBtn);
+        actions.appendChild(previewBtn);
+
+        card.appendChild(topWrap);
+        card.appendChild(rolesList);
+        card.appendChild(actions);
+
+        return card;
+      }
+
+      function buildPosterSheet(unit) {
+        const sheet = document.createElement("section");
+        sheet.className = "poster-sheet";
+
+        const topBar = document.createElement("div");
+        topBar.className = "poster-top-bar";
+
+        const leftInfo = document.createElement("div");
+
+        const hospLabel = document.createElement("div");
+        hospLabel.className = "poster-hospital";
+        hospLabel.textContent = `Eka Kotebe Hospital \u2022 ${unit.category}`;
+
+        const heading = document.createElement("h3");
+        heading.className = "poster-heading";
+        heading.textContent = unit.name;
+
+        const sub = document.createElement("p");
+        sub.className = "poster-sub";
+        sub.textContent = "DRESSING CODE \u2014 Professional Dress Code";
+
+        leftInfo.appendChild(hospLabel);
+        leftInfo.appendChild(heading);
+        leftInfo.appendChild(sub);
+
+        const codeBox = document.createElement("div");
+        codeBox.className = "poster-code-box";
+        codeBox.textContent = unit.code;
+
+        topBar.appendChild(leftInfo);
+        topBar.appendChild(codeBox);
+
+        const grid = document.createElement("div");
+        grid.className = "poster-roles-grid";
+
+        unit.roles.forEach((roleObj) => {
+          const rCard = document.createElement("div");
+          rCard.className = "poster-role-card";
+
+          const rTitle = document.createElement("div");
+          rTitle.className = "poster-role-title";
+          rTitle.appendChild(createRoleIconGroup(roleObj, 24));
+
+          const rName = document.createElement("span");
+          rName.textContent = roleObj.team;
+          rTitle.appendChild(rName);
+          rCard.appendChild(rTitle);
+
+          const scrubLine = document.createElement("div");
+          scrubLine.className = "poster-item-line";
+          scrubLine.appendChild(createShortSleeveScrubSvg(roleObj.team, roleObj.hex, 22));
+          const scrubSpan = document.createElement("span");
+          scrubSpan.textContent = roleObj.scrubLabel;
+          scrubLine.appendChild(scrubSpan);
+          rCard.appendChild(scrubLine);
+
+          if (roleObj.hasGown) {
+            const gownLine = document.createElement("div");
+            gownLine.className = "poster-item-line";
+            gownLine.appendChild(createLongSleeveGownSvg(22));
+            const gownSpan = document.createElement("span");
+            gownSpan.textContent = roleObj.gownLabel || "Gown";
+            gownLine.appendChild(gownSpan);
+            rCard.appendChild(gownLine);
+          }
+
+          grid.appendChild(rCard);
+        });
+
+        const footer = document.createElement("div");
+        footer.className = "poster-footer";
+
+        const footLeft = document.createElement("span");
+        footLeft.textContent = "Eka Kotebe Hospital \u2022 Professional Dress Code Standard";
+
+        const footRight = document.createElement("span");
+        footRight.textContent = `Service Unit Code: ${unit.code}`;
+
+        footer.appendChild(footLeft);
+        footer.appendChild(footRight);
+
+        sheet.appendChild(topBar);
+        sheet.appendChild(grid);
+        sheet.appendChild(footer);
+
+        return sheet;
+      }
+
+      function renderDirectory() {
+        if (!dom.directoryContainer) return;
+
+        const filtered = getFilteredUnits();
+        const trimmedQ = state.search.trim();
+        const hasActiveFilter = Boolean(trimmedQ) || state.category !== "All Units";
+
+        if (dom.resultsCountText) {
+          dom.resultsCountText.textContent = `Showing ${filtered.length} of ${SERVICE_UNITS.length} service units`;
+        }
+        if (dom.activeFilterSummary) {
+          dom.activeFilterSummary.textContent = trimmedQ
+            ? `Department: ${state.category} \u2022 Search: "${trimmedQ}"`
+            : `Department: ${state.category}`;
+        }
+        if (dom.appStatusText) {
+          dom.appStatusText.textContent = `Ready \u2022 ${filtered.length} of ${SERVICE_UNITS.length} Service Units`;
+        }
+
+        dom.directoryContainer.innerHTML = "";
+
+        if (filtered.length === 0) {
+          const empty = document.createElement("div");
+          empty.className = "glass-panel empty-state";
+
+          const h3 = document.createElement("h3");
+          h3.textContent = "No matching service units found";
+
+          const p = document.createElement("p");
+          p.textContent = "Try searching another service unit name, unit code, department, case team, or scrub color, or reset your filters.";
+
+          const resetBtn = document.createElement("button");
+          resetBtn.type = "button";
+          resetBtn.className = "btn btn-primary";
+          resetBtn.textContent = "Reset Filters";
+          resetBtn.addEventListener("click", resetFilters);
+
+          empty.appendChild(h3);
+          empty.appendChild(p);
+          empty.appendChild(resetBtn);
+          dom.directoryContainer.appendChild(empty);
+          return;
+        }
+
+        const groups = CATEGORIES.filter(
+          (cat) => cat.id !== "All Units" && filtered.some((u) => u.category === cat.id)
+        );
+
+        groups.forEach((cat) => {
+          const groupUnits = filtered.filter((u) => u.category === cat.id);
+
+          const section = document.createElement("section");
+          section.className = "category-section";
+
+          const header = document.createElement("div");
+          header.className = "category-header";
+
+          const titleWrap = document.createElement("div");
+          titleWrap.className = "category-title-wrap";
+
+          const dot = document.createElement("span");
+          dot.className = "category-dot";
+          dot.style.backgroundColor = cat.accent;
+
+          const h2 = document.createElement("h2");
+          h2.className = "category-title";
+          h2.textContent = `${cat.label} [${cat.codePrefix}]`;
+
+          titleWrap.appendChild(dot);
+          titleWrap.appendChild(h2);
+
+          const badge = document.createElement("span");
+          badge.className = "category-badge";
+          badge.textContent = `${groupUnits.length} ${groupUnits.length === 1 ? "Unit" : "Units"}`;
+
+          header.appendChild(titleWrap);
+          header.appendChild(badge);
+
+          const grid = document.createElement("div");
+          grid.className = "units-grid";
+          groupUnits.forEach((unit) => {
+            grid.appendChild(buildUnitCard(unit, hasActiveFilter));
+          });
+
+          section.appendChild(header);
+          section.appendChild(grid);
+          dom.directoryContainer.appendChild(section);
+        });
+      }
+
+      function renderAll() {
+        if (dom.searchInput) {
+          dom.searchInput.value = state.search;
+        }
+        renderCaseTeamLegend();
+        renderColorLegend();
+        renderCategoryTabs();
+        renderDirectory();
+      }
+
+      /* =====================================================================
+         7. MODAL, PRINT & RESET CONTROLLERS
+         ===================================================================== */
+      function openPosterModal(unitId) {
+        const unit = SERVICE_UNITS.find((u) => u.id === unitId);
+        if (!unit || !dom.posterModal || !dom.posterModalBody) return;
+
+        state.activeModalUnitId = unit.id;
+        if (dom.posterModalTitle) {
+          dom.posterModalTitle.textContent = `Poster Preview \u2014 ${unit.name} [${unit.code}]`;
+        }
+        dom.posterModalBody.innerHTML = "";
+        dom.posterModalBody.appendChild(buildPosterSheet(unit));
+        dom.posterModal.classList.add("open");
+        if (dom.closeModalBtn) {
+          dom.closeModalBtn.focus();
+        }
+      }
+
+      function closePosterModal() {
+        if (!dom.posterModal) return;
+        dom.posterModal.classList.remove("open");
+        state.activeModalUnitId = null;
+      }
+
+      function printSinglePoster() {
+        if (!state.activeModalUnitId) return;
+        document.body.classList.remove("printing-batch");
+        document.body.classList.add("printing-modal");
+        window.print();
+        setTimeout(() => {
+          document.body.classList.remove("printing-modal");
+        }, 300);
+      }
+
+      function printAllFilteredPosters() {
+        const matches = getFilteredUnits();
+        if (matches.length === 0) {
+          showToast("No matching service units to print");
+          return;
+        }
+        if (!dom.batchPrintArea) return;
+
+        dom.batchPrintArea.innerHTML = "";
+        matches.forEach((unit) => {
+          dom.batchPrintArea.appendChild(buildPosterSheet(unit));
+        });
+
+        document.body.classList.remove("printing-modal");
+        document.body.classList.add("printing-batch");
+        window.print();
+        setTimeout(() => {
+          document.body.classList.remove("printing-batch");
+          dom.batchPrintArea.innerHTML = "";
+        }, 300);
+      }
+
+      function resetFilters() {
+        state.category = "All Units";
+        state.search = "";
+        savePersistedState();
+        renderAll();
+        showToast("Filters reset to All Units");
+      }
+
+      /* =====================================================================
+         8. SAFE INITIALIZATION & EVENT BINDING
+         ===================================================================== */
+      function bindEvents() {
+        if (dom.themeToggleBtn) {
+          dom.themeToggleBtn.addEventListener("click", () => {
+            applyTheme(state.theme === "dark" ? "light" : "dark");
+          });
+        }
+
+        if (dom.searchInput) {
+          dom.searchInput.addEventListener("input", (e) => {
+            state.search = e.target.value || "";
+            savePersistedState();
+            renderCaseTeamLegend();
+            renderColorLegend();
+            renderCategoryTabs();
+            renderDirectory();
+          });
+        }
+
+        if (dom.clearSearchBtn) {
+          dom.clearSearchBtn.addEventListener("click", () => {
+            state.search = "";
+            savePersistedState();
+            renderAll();
+            if (dom.searchInput) dom.searchInput.focus();
+          });
+        }
+
+        if (dom.resetFiltersBtn) {
+          dom.resetFiltersBtn.addEventListener("click", resetFilters);
+        }
+
+        if (dom.printAllFilteredBtn) {
+          dom.printAllFilteredBtn.addEventListener("click", printAllFilteredPosters);
+        }
+
+        if (dom.closeModalBtn) {
+          dom.closeModalBtn.addEventListener("click", closePosterModal);
+        }
+
+        if (dom.posterModal) {
+          dom.posterModal.addEventListener("click", (e) => {
+            if (e.target === dom.posterModal) {
+              closePosterModal();
+            }
+          });
+        }
+
+        if (dom.modalCopyTextBtn) {
+          dom.modalCopyTextBtn.addEventListener("click", () => {
+            const unit = SERVICE_UNITS.find((u) => u.id === state.activeModalUnitId);
+            if (unit) {
+              copyPosterText(formatPosterText(unit), `Copied poster text for ${unit.name}`);
+            }
+          });
+        }
+
+        if (dom.modalPrintBtn) {
+          dom.modalPrintBtn.addEventListener("click", printSinglePoster);
+        }
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && dom.posterModal && dom.posterModal.classList.contains("open")) {
+            closePosterModal();
+          }
+        });
+      }
+
+      function initApp() {
+        try {
+          cacheDom();
+          loadPersistedState();
+          applyTheme(state.theme);
+          bindEvents();
+          renderAll();
+        } catch (err) {
+          if (dom.appStatusText) {
+            dom.appStatusText.textContent = "Ready (Safe Mode)";
+          }
+          if (dom.directoryContainer && dom.directoryContainer.children.length === 0) {
+            renderDirectory();
+          }
+        }
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", initApp, { once: true });
+      } else {
+        initApp();
+      }
+    })();
+  </script>
+</body>
+</html>
