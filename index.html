@@ -1,4 +1,4 @@
-Based on MOH Dress code 
+Based MOH Dressing code 
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -695,13 +695,13 @@ Based on MOH Dress code
     }
 
     /* =========================================================================
-       7. POSTER MODAL & PRINTABLE POSTER LAYOUT
+       7. POSTER MODAL & A4 PRINTABLE POSTER LAYOUT (LARGE FONTS & ICONS)
        ========================================================================= */
     .modal-backdrop {
       position: fixed;
       inset: 0;
       z-index: 1000;
-      background: rgba(2, 6, 23, 0.68);
+      background: rgba(2, 6, 23, 0.72);
       backdrop-filter: blur(8px);
       display: none;
       align-items: center;
@@ -716,8 +716,8 @@ Based on MOH Dress code
 
     .modal-dialog {
       width: 100%;
-      max-width: 780px;
-      max-height: 92vh;
+      max-width: 900px;
+      max-height: 94vh;
       overflow-y: auto;
       padding: 1.5rem;
       background: var(--glass-bg-strong);
@@ -738,7 +738,7 @@ Based on MOH Dress code
 
     .modal-title {
       margin: 0;
-      font-size: 1.05rem;
+      font-size: 1.1rem;
       font-weight: 800;
     }
 
@@ -748,56 +748,62 @@ Based on MOH Dress code
       gap: 0.5rem;
     }
 
+    /* A4-proportioned poster sheet on screen & A4 full-page sheet on print */
     .poster-sheet {
       background: #ffffff;
       color: #0f172a;
-      border: 3px solid #0f172a;
-      border-radius: 16px;
-      padding: 1.85rem;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+      border: 4px solid #0f172a;
+      border-radius: 18px;
+      padding: 1.75rem 2rem;
+      box-shadow: 0 14px 34px rgba(15, 23, 42, 0.16);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
     }
 
     .poster-top-bar {
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      gap: 1rem;
-      border-bottom: 3px solid #0f172a;
-      padding-bottom: 1rem;
-      margin-bottom: 1.4rem;
+      gap: 1.25rem;
+      border-bottom: 4px solid #0f172a;
+      padding-bottom: 1.1rem;
     }
 
     .poster-hospital {
-      font-size: 0.85rem;
-      font-weight: 800;
-      letter-spacing: 0.1em;
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: 0.09em;
       text-transform: uppercase;
       color: #0369a1;
     }
 
     .poster-heading {
-      margin: 0.25rem 0 0;
-      font-size: 1.9rem;
-      font-weight: 900;
-      line-height: 1.15;
+      margin: 0.3rem 0 0;
+      font-size: 2.35rem;
+      font-weight: 950;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
       color: #0f172a;
     }
 
     .poster-sub {
-      margin: 0.35rem 0 0;
-      font-size: 0.94rem;
-      font-weight: 600;
-      color: #475569;
+      margin: 0.45rem 0 0;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      color: #334155;
     }
 
     .poster-code-box {
       font-family: var(--font-mono);
-      font-size: 0.95rem;
-      font-weight: 800;
-      padding: 0.45rem 0.85rem;
-      border: 2px solid #0f172a;
-      border-radius: 10px;
-      background: #f8fafc;
+      font-size: 1.25rem;
+      font-weight: 900;
+      padding: 0.55rem 1rem;
+      border: 3px solid #0f172a;
+      border-radius: 12px;
+      background: #f1f5f9;
       color: #0f172a;
       white-space: nowrap;
     }
@@ -805,53 +811,61 @@ Based on MOH Dress code
     .poster-roles-grid {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 1rem;
-      margin-bottom: 1.4rem;
+      gap: 1.15rem;
+      flex: 1;
+      align-content: stretch;
     }
 
-    @media (min-width: 600px) {
-      .poster-roles-grid {
+    @media (min-width: 640px) {
+      .poster-roles-grid.two-col {
         grid-template-columns: repeat(2, 1fr);
       }
     }
 
     .poster-role-card {
-      border: 2px solid #cbd5e1;
-      border-radius: 12px;
-      padding: 1rem;
+      border: 2.5px solid #0f172a;
+      border-radius: 16px;
+      padding: 1.15rem 1.3rem;
       background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 0.85rem;
     }
 
     .poster-role-title {
-      font-size: 1.05rem;
-      font-weight: 800;
-      margin-bottom: 0.65rem;
+      font-size: 1.45rem;
+      font-weight: 900;
+      line-height: 1.2;
       color: #0f172a;
       display: flex;
       align-items: center;
-      gap: 0.5rem;
+      gap: 0.7rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid #cbd5e1;
     }
 
     .poster-item-line {
       display: flex;
       align-items: center;
-      gap: 0.55rem;
-      margin-bottom: 0.45rem;
-      font-size: 0.92rem;
-      font-weight: 700;
-      color: #1e293b;
+      gap: 0.85rem;
+      font-size: 1.3rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: #0f172a;
     }
 
     .poster-footer {
-      border-top: 2px dashed #94a3b8;
-      padding-top: 0.85rem;
+      border-top: 3px dashed #64748b;
+      padding-top: 0.9rem;
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      font-weight: 600;
-      color: #475569;
+      align-items: center;
+      gap: 0.6rem;
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: #334155;
     }
 
     #batchPrintArea {
@@ -885,15 +899,19 @@ Based on MOH Dress code
     }
 
     /* =========================================================================
-       9. PRINT STYLESHEET (@media print)
+       9. A4 PRINT STYLESHEET (@media print)
        ========================================================================= */
     @media print {
       @page {
-        size: auto;
-        margin: 12mm;
+        size: A4 portrait;
+        margin: 10mm;
       }
 
-      body {
+      html, body {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0 !important;
+        padding: 0 !important;
         background: #ffffff !important;
         color: #0f172a !important;
       }
@@ -908,6 +926,7 @@ Based on MOH Dress code
         position: static !important;
         background: #ffffff !important;
         padding: 0 !important;
+        overflow: visible !important;
       }
 
       body.printing-modal .modal-toolbar {
@@ -917,31 +936,98 @@ Based on MOH Dress code
       body.printing-modal .modal-dialog {
         max-height: none !important;
         max-width: 100% !important;
+        width: 100% !important;
         box-shadow: none !important;
         border: none !important;
         padding: 0 !important;
+        margin: 0 !important;
         background: #ffffff !important;
-      }
-
-      body.printing-modal .poster-sheet {
-        box-shadow: none !important;
-        break-inside: avoid;
       }
 
       body.printing-batch #batchPrintArea {
         display: block !important;
+        width: 100% !important;
+      }
+
+      .poster-sheet {
+        box-shadow: none !important;
+        border: 3.5pt solid #0f172a !important;
+        border-radius: 14pt !important;
+        width: 100% !important;
+        min-height: 274mm !important;
+        height: 274mm !important;
+        padding: 12mm 14mm !important;
+        gap: 8mm !important;
+        box-sizing: border-box !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
       }
 
       body.printing-batch .poster-sheet {
-        box-shadow: none !important;
-        page-break-after: always;
-        break-after: page;
-        margin-bottom: 0;
+        page-break-after: always !important;
+        break-after: page !important;
       }
 
       body.printing-batch .poster-sheet:last-child {
-        page-break-after: auto;
-        break-after: auto;
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+
+      .poster-top-bar {
+        padding-bottom: 6mm !important;
+        border-bottom: 3pt solid #0f172a !important;
+      }
+
+      .poster-hospital {
+        font-size: 13pt !important;
+        letter-spacing: 0.08em !important;
+      }
+
+      .poster-heading {
+        font-size: 36pt !important;
+        line-height: 1.06 !important;
+        margin-top: 2mm !important;
+      }
+
+      .poster-sub {
+        font-size: 16pt !important;
+        margin-top: 2.5mm !important;
+      }
+
+      .poster-code-box {
+        font-size: 16pt !important;
+        padding: 3.5mm 6mm !important;
+        border: 2.5pt solid #0f172a !important;
+        border-radius: 8pt !important;
+      }
+
+      .poster-roles-grid {
+        gap: 6mm !important;
+      }
+
+      .poster-role-card {
+        border: 2.5pt solid #0f172a !important;
+        border-radius: 12pt !important;
+        padding: 6mm 7mm !important;
+        gap: 4.5mm !important;
+      }
+
+      .poster-role-title {
+        font-size: 22pt !important;
+        padding-bottom: 3mm !important;
+        border-bottom: 2pt solid #94a3b8 !important;
+        gap: 4mm !important;
+      }
+
+      .poster-item-line {
+        font-size: 20pt !important;
+        gap: 5mm !important;
+      }
+
+      .poster-footer {
+        font-size: 12pt !important;
+        padding-top: 4mm !important;
+        border-top: 2pt dashed #64748b !important;
       }
 
       .dressing-svg,
@@ -967,12 +1053,12 @@ Based on MOH Dress code
           </div>
           <h1 class="header-title">Eka Kotebe Hospital — Professional Dressing Code Poster Directory &amp; Printable Poster Generator</h1>
           <p class="header-subtitle">
-            Standardized dressing code assignments across all 29 service units and 5 departments, pairing short-sleeve scrub icons and long-sleeve gown icons for physicians with short-sleeve scrub icons for case teams, poster text copy, and printable poster sheets.
+            Standardized dressing code assignments across all 29 service units and 5 departments, pairing short-sleeve scrub icons and white long-sleeve gown icons for physicians with short-sleeve scrub icons for case teams, A4 full-page printable posters, and instant poster text copy.
           </p>
         </div>
         <div class="header-actions">
-          <button type="button" class="btn btn-primary" id="printAllFilteredBtn" title="Print posters for all currently matching service units">
-            <span>Print All Filtered</span>
+          <button type="button" class="btn btn-primary" id="printAllFilteredBtn" title="Print full-page A4 posters for all currently matching service units">
+            <span>Print Filtered/All A4 Posters</span>
           </button>
           <button type="button" class="btn" id="themeToggleBtn" aria-label="Toggle light and dark theme">
             <span id="themeIcon" aria-hidden="true">&#9789;</span>
@@ -986,14 +1072,14 @@ Based on MOH Dress code
         <div>
           <div class="legend-header">
             <span class="legend-label">Case Team &amp; Uniform SVG Legend</span>
-            <span class="legend-hint">Click any case team to filter or highlight matching service units</span>
+            <span class="legend-hint">Click any case team to filter matching service units</span>
           </div>
           <div class="legend-grid" id="caseTeamLegendGrid"></div>
         </div>
         <div>
           <div class="legend-header">
-            <span class="legend-label">Scrub Color &amp; Gown Icon Reference</span>
-            <span class="legend-hint">Short-sleeve scrub icons with long-sleeve gown icon for physicians</span>
+            <span class="legend-label">Scrub Color &amp; Physician Gown Icon Reference</span>
+            <span class="legend-hint">Short-sleeve scrub icons plus white long-sleeve gown icon for physicians</span>
           </div>
           <div class="legend-grid" id="colorLegendGrid"></div>
         </div>
@@ -1029,14 +1115,14 @@ Based on MOH Dress code
     <main id="directoryContainer"></main>
   </div>
 
-  <!-- Printable Poster Preview Modal -->
+  <!-- A4 Printable Poster Preview Modal -->
   <div class="modal-backdrop" id="posterModal" role="dialog" aria-modal="true" aria-labelledby="posterModalTitle">
     <div class="modal-dialog">
       <div class="modal-toolbar">
-        <h2 class="modal-title" id="posterModalTitle">Poster Preview</h2>
+        <h2 class="modal-title" id="posterModalTitle">A4 Poster Preview</h2>
         <div class="modal-btns">
           <button type="button" class="btn btn-sm" id="modalCopyTextBtn">Copy Poster Text</button>
-          <button type="button" class="btn btn-sm btn-primary" id="modalPrintBtn">Print Poster</button>
+          <button type="button" class="btn btn-sm btn-primary" id="modalPrintBtn">Print Single Poster</button>
           <button type="button" class="btn btn-sm" id="closeModalBtn" aria-label="Close modal">Close</button>
         </div>
       </div>
@@ -1044,7 +1130,7 @@ Based on MOH Dress code
     </div>
   </div>
 
-  <!-- Batch Print Container -->
+  <!-- Batch A4 Print Container -->
   <div id="batchPrintArea" aria-hidden="true"></div>
 
   <!-- Toast Feedback -->
@@ -1059,9 +1145,9 @@ Based on MOH Dress code
          ===================================================================== */
       const SCRUB_COLORS = [
         { label: "Scrub Silver", hex: "#C0C0C0", note: "OPD, Ward & Psych Emergency Scrub" },
-        { label: "Scrub Sky Blue", hex: "#87CEEB", note: "OPD & Ward Nursing Scrub" },
+        { label: "Scrub Sky blue", hex: "#87CEEB", note: "OPD & Ward Nursing Scrub" },
         { label: "Scrub Purple", hex: "#800080", note: "Midwifery Scrub" },
-        { label: "Scrub Blue Black", hex: "#0B132B", note: "Psychiatry & Support Scrub" },
+        { label: "Scrub Blue black", hex: "#0B132B", note: "Psychiatry & Support Scrub" },
         { label: "Scrub Burgundy", hex: "#800020", note: "Emergency Scrub" },
         { label: "Scrub Green", hex: "#008000", note: "Critical Care & OR Scrub" }
       ];
@@ -1069,15 +1155,16 @@ Based on MOH Dress code
       const CASE_TEAM_LEGEND = [
         {
           team: "Physician",
-          summary: "Short-sleeve scrub + long-sleeve gown",
+          summary: "Short-sleeve scrub + white long-sleeve gown",
           scrubLabel: "Scrub Silver",
           hex: "#C0C0C0",
-          hasGown: true
+          hasGown: true,
+          gownLabel: "White Gown"
         },
         {
           team: "Nurse",
-          summary: "Scrub Sky Blue, Scrub Blue Black, Scrub Burgundy, Scrub Green",
-          scrubLabel: "Scrub Sky Blue",
+          summary: "Scrub Sky blue, Scrub Blue black, Scrub Burgundy, Scrub Green",
+          scrubLabel: "Scrub Sky blue",
           hex: "#87CEEB",
           hasGown: false
         },
@@ -1089,30 +1176,30 @@ Based on MOH Dress code
           hasGown: false
         },
         {
-          team: "Psychiatry Professional",
-          summary: "Scrub Blue Black",
-          scrubLabel: "Scrub Blue Black",
+          team: "Psychiatry professional",
+          summary: "Scrub Blue black",
+          scrubLabel: "Scrub Blue black",
           hex: "#0B132B",
           hasGown: false
         },
         {
           team: "Lab",
-          summary: "Scrub Blue Black",
-          scrubLabel: "Scrub Blue Black",
+          summary: "Scrub Blue black",
+          scrubLabel: "Scrub Blue black",
           hex: "#0B132B",
           hasGown: false
         },
         {
           team: "Pharmacy",
-          summary: "Scrub Blue Black",
-          scrubLabel: "Scrub Blue Black",
+          summary: "Scrub Blue black",
+          scrubLabel: "Scrub Blue black",
           hex: "#0B132B",
           hasGown: false
         },
         {
-          team: "Anesthesia",
-          summary: "Scrub Blue Black",
-          scrubLabel: "Scrub Blue Black",
+          team: "Anesth",
+          summary: "Scrub Blue black",
+          scrubLabel: "Scrub Blue black",
           hex: "#0B132B",
           hasGown: false
         }
@@ -1121,10 +1208,10 @@ Based on MOH Dress code
       const CATEGORIES = [
         { id: "All Units", label: "All Units", codePrefix: "ALL", accent: "#0284c7" },
         { id: "OPDs", label: "OPDs (Outpatient Departments)", codePrefix: "OPD", accent: "#2563eb" },
-        { id: "Wards", label: "Wards", codePrefix: "WRD", accent: "#0ea5e9" },
-        { id: "Emergency Units", label: "Emergency Units", codePrefix: "EMR", accent: "#dc2626" },
-        { id: "Critical Care & Surgical", label: "Critical Care & Surgical", codePrefix: "CCU", accent: "#16a34a" },
-        { id: "Support Services", label: "Support Services", codePrefix: "SUP", accent: "#475569" }
+        { id: "Wards", label: "Wards", codePrefix: "WARD", accent: "#0ea5e9" },
+        { id: "Emergency Units", label: "Emergency Units", codePrefix: "EMERGENCY", accent: "#dc2626" },
+        { id: "Critical Care & Surgical", label: "Critical Care & Surgical", codePrefix: "CRITICAL", accent: "#16a34a" },
+        { id: "Support Services", label: "Support Services", codePrefix: "SUPPORT", accent: "#475569" }
       ];
 
       const SERVICE_UNITS = [
@@ -1135,8 +1222,8 @@ Based on MOH Dress code
           code: "OPD-MED",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1145,8 +1232,8 @@ Based on MOH Dress code
           code: "OPD-PED",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1155,7 +1242,7 @@ Based on MOH Dress code
           code: "OPD-GYN",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
             { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
           ]
         },
@@ -1165,8 +1252,8 @@ Based on MOH Dress code
           code: "OPD-SUR",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1175,9 +1262,9 @@ Based on MOH Dress code
           code: "OPD-PSY",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false },
-            { team: "Psychiatry Professional", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false },
+            { team: "Psychiatry professional", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1186,8 +1273,8 @@ Based on MOH Dress code
           code: "OPD-OPH",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1196,8 +1283,8 @@ Based on MOH Dress code
           code: "OPD-DER",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1206,20 +1293,20 @@ Based on MOH Dress code
           code: "OPD-DEN",
           category: "OPDs",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
 
-        // 2. Wards [WRD] — 8 units
+        // 2. Wards [WARD] — 8 units
         {
           id: "WRD-MED",
           name: "MEDICAL WARD",
           code: "WRD-MED",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1228,8 +1315,8 @@ Based on MOH Dress code
           code: "WRD-PED",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1238,7 +1325,7 @@ Based on MOH Dress code
           code: "WRD-LBR",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
             { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
           ]
         },
@@ -1248,7 +1335,7 @@ Based on MOH Dress code
           code: "WRD-MAT",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
             { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
           ]
         },
@@ -1258,8 +1345,8 @@ Based on MOH Dress code
           code: "WRD-SUR",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Sky Blue", hex: "#87CEEB", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Sky blue", hex: "#87CEEB", hasGown: false }
           ]
         },
         {
@@ -1268,8 +1355,8 @@ Based on MOH Dress code
           code: "WRD-PSY-M",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1278,8 +1365,8 @@ Based on MOH Dress code
           code: "WRD-PSY-F",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1288,19 +1375,19 @@ Based on MOH Dress code
           code: "WRD-PSY-SUB",
           category: "Wards",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
 
-        // 3. Emergency Units [EMR] — 6 units
+        // 3. Emergency Units [EMERGENCY] — 6 units
         {
           id: "EMR-ADT",
           name: "ADULT EMERGENCY",
           code: "EMR-ADT",
           category: "Emergency Units",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "White Gown" },
             { team: "Nurse", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: false }
           ]
         },
@@ -1310,7 +1397,7 @@ Based on MOH Dress code
           code: "EMR-ETAT",
           category: "Emergency Units",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "White Gown" },
             { team: "Nurse", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: false }
           ]
         },
@@ -1320,7 +1407,7 @@ Based on MOH Dress code
           code: "EMR-GYN",
           category: "Emergency Units",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#800020", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "White Gown" },
             { team: "Midwife", scrubLabel: "Scrub Purple", hex: "#800080", hasGown: false }
           ]
         },
@@ -1330,9 +1417,9 @@ Based on MOH Dress code
           code: "EMR-PSY",
           category: "Emergency Units",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#800020", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false },
-            { team: "Psychiatry Professional", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Burgundy", hex: "#800020", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false },
+            { team: "Psychiatry professional", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1341,8 +1428,8 @@ Based on MOH Dress code
           code: "EMR-PSY-M",
           category: "Emergency Units",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1351,20 +1438,20 @@ Based on MOH Dress code
           code: "EMR-PSY-F",
           category: "Emergency Units",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "Gown" },
-            { team: "Nurse", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false },
-            { team: "Psychiatry Professional", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Physician", scrubLabel: "Scrub Silver", hex: "#C0C0C0", hasGown: true, gownLabel: "White Gown" },
+            { team: "Nurse", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false },
+            { team: "Psychiatry professional", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
 
-        // 4. Critical Care & Surgical [CCU] — 4 units
+        // 4. Critical Care & Surgical [CRITICAL] — 4 units
         {
           id: "CCU-AICU",
           name: "ADULT ICU",
           code: "CCU-AICU",
           category: "Critical Care & Surgical",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "White Gown" },
             { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
           ]
         },
@@ -1374,7 +1461,7 @@ Based on MOH Dress code
           code: "CCU-PICU",
           category: "Critical Care & Surgical",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "White Gown" },
             { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
           ]
         },
@@ -1384,7 +1471,7 @@ Based on MOH Dress code
           code: "CCU-NICU",
           category: "Critical Care & Surgical",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "White Gown" },
             { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
           ]
         },
@@ -1394,20 +1481,20 @@ Based on MOH Dress code
           code: "CCU-OR",
           category: "Critical Care & Surgical",
           roles: [
-            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "Gown" },
+            { team: "Physician", scrubLabel: "Scrub Green", hex: "#008000", hasGown: true, gownLabel: "White Gown" },
             { team: "Nurse", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false },
             { team: "Midwife", scrubLabel: "Scrub Green", hex: "#008000", hasGown: false }
           ]
         },
 
-        // 5. Support Services [SUP] — 3 units
+        // 5. Support Services [SUPPORT] — 3 units
         {
           id: "SUP-LAB",
           name: "LABORATORY",
           code: "SUP-LAB",
           category: "Support Services",
           roles: [
-            { team: "Lab", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Lab", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1416,7 +1503,7 @@ Based on MOH Dress code
           code: "SUP-PHM",
           category: "Support Services",
           roles: [
-            { team: "Pharmacy", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Pharmacy", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         },
         {
@@ -1425,13 +1512,13 @@ Based on MOH Dress code
           code: "SUP-ANE",
           category: "Support Services",
           roles: [
-            { team: "Anesthesia", scrubLabel: "Scrub Blue Black", hex: "#0B132B", hasGown: false }
+            { team: "Anesth", scrubLabel: "Scrub Blue black", hex: "#0B132B", hasGown: false }
           ]
         }
       ];
 
       /* =====================================================================
-         2. INLINE SVG ICON BUILDERS (SHORT-SLEEVE SCRUBS & LONG-SLEEVE GOWN)
+         2. INLINE SVG ICON BUILDERS (SHORT-SLEEVE SCRUBS & WHITE LONG-SLEEVE GOWN)
          ===================================================================== */
       function createSvgElement(tag, attrs) {
         const node = document.createElementNS("http://www.w3.org/2000/svg", tag);
@@ -1444,7 +1531,7 @@ Based on MOH Dress code
       }
 
       /**
-       * Creates a short-sleeve scrub SVG icon colored in the assigned scrub color
+       * Creates a crisp short-sleeve scrub SVG icon colored in the assigned scrub color
        * with a case-team emblem mark.
        */
       function createShortSleeveScrubSvg(teamName, hexColor, sizePx) {
@@ -1503,7 +1590,6 @@ Based on MOH Dress code
 
         const key = String(teamName || "").toLowerCase();
         if (key.includes("physician")) {
-          // Stethoscope / medical badge on physician scrub
           svg.appendChild(createSvgElement("circle", {
             cx: "14",
             cy: "15.8",
@@ -1568,10 +1654,10 @@ Based on MOH Dress code
       }
 
       /**
-       * Creates a distinct long-sleeve gown SVG icon with full-length sleeves
+       * Creates a crisp white long-sleeve gown SVG icon with distinct long sleeves
        * extending down to wrist cuffs, lapel collar, and chest pocket detail.
        */
-      function createLongSleeveGownSvg(sizePx) {
+      function createWhiteLongSleeveGownSvg(sizePx) {
         const px = sizePx || 24;
         const svg = createSvgElement("svg", {
           width: px,
@@ -1581,10 +1667,10 @@ Based on MOH Dress code
         });
         svg.classList.add("dressing-svg");
 
-        // Long-sleeve gown body extending down to wrist cuffs
+        // White long-sleeve gown body extending down to wrist cuffs
         svg.appendChild(createSvgElement("path", {
           d: "M10.2 3.5h7.6l1.8 3.2 2.9 14.7-2.7.7-2.6-12.1-.2 16.2h-6l-.2-16.2-2.6 12.1-2.7-.7L8.4 6.7l1.8-3.2z",
-          fill: "#f8fafc",
+          fill: "#ffffff",
           stroke: "#0f172a",
           "stroke-width": "1.6",
           "stroke-linejoin": "round"
@@ -1623,19 +1709,19 @@ Based on MOH Dress code
           width: "2.4",
           height: "2.6",
           rx: "0.4",
-          fill: "#ffffff",
+          fill: "#f8fafc",
           stroke: "#0f172a",
           "stroke-width": "1.05"
         }));
 
-        // Wrist cuffs on long sleeves
+        // Distinct wrist cuffs on long sleeves
         svg.appendChild(createSvgElement("line", {
           x1: "5.2",
           y1: "20.8",
           x2: "7.9",
           y2: "21.5",
           stroke: "#0f172a",
-          "stroke-width": "1.6",
+          "stroke-width": "1.7",
           "stroke-linecap": "round"
         }));
         svg.appendChild(createSvgElement("line", {
@@ -1644,7 +1730,7 @@ Based on MOH Dress code
           x2: "22.8",
           y2: "20.8",
           stroke: "#0f172a",
-          "stroke-width": "1.6",
+          "stroke-width": "1.7",
           "stroke-linecap": "round"
         }));
 
@@ -1652,9 +1738,9 @@ Based on MOH Dress code
       }
 
       /**
-       * Renders a container holding the appropriate SVG icon(s) for a role:
-       * Physicians get BOTH a short-sleeve scrub icon and a long-sleeve gown icon.
-       * Other case teams get their short-sleeve scrub icon.
+       * Renders the icon group for a case team:
+       * Physicians receive both a short-sleeve scrub icon and a white long-sleeve gown icon.
+       * Non-physician case teams receive their short-sleeve scrub icon.
        */
       function createRoleIconGroup(roleObj, sizePx) {
         const wrap = document.createElement("span");
@@ -1667,7 +1753,7 @@ Based on MOH Dress code
         wrap.appendChild(scrubIcon);
 
         if (roleObj && roleObj.hasGown) {
-          wrap.appendChild(createLongSleeveGownSvg(sizePx));
+          wrap.appendChild(createWhiteLongSleeveGownSvg(sizePx));
         }
         return wrap;
       }
@@ -1676,9 +1762,9 @@ Based on MOH Dress code
          3. STORAGE, APPLICATION STATE & DOM REFERENCES
          ===================================================================== */
       const STORAGE_KEYS = {
-        THEME: "eka_kotebe_poster_theme_v6",
-        CATEGORY: "eka_kotebe_poster_category_v6",
-        SEARCH: "eka_kotebe_poster_search_v6"
+        THEME: "eka_kotebe_poster_theme_v7",
+        CATEGORY: "eka_kotebe_poster_category_v7",
+        SEARCH: "eka_kotebe_poster_search_v7"
       };
 
       const state = {
@@ -1730,7 +1816,7 @@ Based on MOH Dress code
             window.localStorage.setItem(key, value);
           }
         } catch (err) {
-          // Ignore restricted/offline storage errors
+          // Safe fallback when storage is unavailable
         }
       }
 
@@ -1827,7 +1913,7 @@ Based on MOH Dress code
       }
 
       /* =====================================================================
-         5. POSTER TEXT FORMATTER & FILTER LOGIC
+         5. POSTER TEXT FORMATTER (NO HEX CODES) & FILTER LOGIC
          ===================================================================== */
       function formatPosterText(unit) {
         const lines = [
@@ -1839,7 +1925,7 @@ Based on MOH Dress code
         ];
         unit.roles.forEach((r) => {
           if (r.hasGown) {
-            lines.push(`- ${r.team}: ${r.scrubLabel} + ${r.gownLabel || "Gown"}`);
+            lines.push(`- ${r.team}: ${r.scrubLabel} + ${r.gownLabel || "White Gown"}`);
           } else {
             lines.push(`- ${r.team}: ${r.scrubLabel}`);
           }
@@ -1861,8 +1947,7 @@ Based on MOH Dress code
             ...unit.roles.flatMap((r) => [
               r.team,
               r.scrubLabel,
-              r.gownLabel || "",
-              r.hex
+              r.gownLabel || ""
             ])
           ]
             .join(" ")
@@ -1873,7 +1958,7 @@ Based on MOH Dress code
       }
 
       /* =====================================================================
-         6. RENDERERS (LEGENDS, TABS, SERVICE UNIT CARDS, POSTER SHEET)
+         6. RENDERERS (LEGENDS, TABS, SERVICE UNIT CARDS, A4 POSTER SHEET)
          ===================================================================== */
       function renderCaseTeamLegend() {
         if (!dom.caseTeamLegendGrid) return;
@@ -1889,7 +1974,7 @@ Based on MOH Dress code
           }
           btn.title = `Filter service units by ${entry.team}`;
 
-          btn.appendChild(createRoleIconGroup(entry, 24));
+          btn.appendChild(createRoleIconGroup(entry, 26));
 
           const textWrap = document.createElement("span");
           textWrap.className = "legend-text";
@@ -1931,12 +2016,12 @@ Based on MOH Dress code
           const btn = document.createElement("button");
           btn.type = "button";
           btn.className = "legend-pill";
-          if (q && (q === sc.label.toLowerCase() || q === sc.hex.toLowerCase())) {
+          if (q && q === sc.label.toLowerCase()) {
             btn.classList.add("selected");
           }
           btn.title = `Filter service units by ${sc.label}`;
 
-          btn.appendChild(createShortSleeveScrubSvg("Nurse", sc.hex, 24));
+          btn.appendChild(createShortSleeveScrubSvg("Nurse", sc.hex, 26));
 
           const textWrap = document.createElement("span");
           textWrap.className = "legend-text";
@@ -1968,19 +2053,19 @@ Based on MOH Dress code
           dom.colorLegendGrid.appendChild(btn);
         });
 
-        // Dedicated Long-Sleeve Gown reference pill
+        // White long-sleeve gown reference pill for physicians
         const gownBtn = document.createElement("button");
         gownBtn.type = "button";
         gownBtn.className = "legend-pill";
         if (q === "physician") {
           gownBtn.classList.add("selected");
         }
-        gownBtn.title = "Filter service units with Physician Gown";
+        gownBtn.title = "Filter service units with Physician white long-sleeve gown";
 
         const pairWrap = document.createElement("span");
         pairWrap.className = "legend-icons-pair";
-        pairWrap.appendChild(createShortSleeveScrubSvg("Physician", "#C0C0C0", 24));
-        pairWrap.appendChild(createLongSleeveGownSvg(24));
+        pairWrap.appendChild(createShortSleeveScrubSvg("Physician", "#C0C0C0", 26));
+        pairWrap.appendChild(createWhiteLongSleeveGownSvg(26));
         gownBtn.appendChild(pairWrap);
 
         const gownText = document.createElement("span");
@@ -1990,7 +2075,7 @@ Based on MOH Dress code
         gownTitle.textContent = "Physician Gown";
         const gownNote = document.createElement("span");
         gownNote.className = "legend-colors";
-        gownNote.textContent = "Short-sleeve scrub + long-sleeve gown";
+        gownNote.textContent = "Short-sleeve scrub + white long-sleeve gown";
         gownText.appendChild(gownTitle);
         gownText.appendChild(gownNote);
         gownBtn.appendChild(gownText);
@@ -2094,7 +2179,7 @@ Based on MOH Dress code
 
           const header = document.createElement("div");
           header.className = "role-header";
-          header.appendChild(createRoleIconGroup(roleObj, 22));
+          header.appendChild(createRoleIconGroup(roleObj, 24));
 
           const roleName = document.createElement("span");
           roleName.className = "role-title";
@@ -2106,7 +2191,7 @@ Based on MOH Dress code
 
           const scrubTag = document.createElement("span");
           scrubTag.className = "uniform-tag";
-          scrubTag.appendChild(createShortSleeveScrubSvg(roleObj.team, roleObj.hex, 18));
+          scrubTag.appendChild(createShortSleeveScrubSvg(roleObj.team, roleObj.hex, 20));
           const scrubTxt = document.createElement("span");
           scrubTxt.textContent = roleObj.scrubLabel;
           scrubTag.appendChild(scrubTxt);
@@ -2115,9 +2200,9 @@ Based on MOH Dress code
           if (roleObj.hasGown) {
             const gownTag = document.createElement("span");
             gownTag.className = "uniform-tag";
-            gownTag.appendChild(createLongSleeveGownSvg(18));
+            gownTag.appendChild(createWhiteLongSleeveGownSvg(20));
             const gownTxt = document.createElement("span");
-            gownTxt.textContent = roleObj.gownLabel || "Gown";
+            gownTxt.textContent = roleObj.gownLabel || "White Gown";
             gownTag.appendChild(gownTxt);
             badges.appendChild(gownTag);
           }
@@ -2133,7 +2218,7 @@ Based on MOH Dress code
         const copyBtn = document.createElement("button");
         copyBtn.type = "button";
         copyBtn.className = "btn btn-sm";
-        copyBtn.textContent = "Copy Text";
+        copyBtn.textContent = "Copy Poster Text";
         copyBtn.addEventListener("click", () => {
           copyPosterText(formatPosterText(unit), `Copied poster text for ${unit.name}`);
         });
@@ -2141,7 +2226,7 @@ Based on MOH Dress code
         const previewBtn = document.createElement("button");
         previewBtn.type = "button";
         previewBtn.className = "btn btn-sm btn-primary";
-        previewBtn.textContent = "Preview Poster";
+        previewBtn.textContent = "Preview A4 Poster";
         previewBtn.addEventListener("click", () => {
           openPosterModal(unit.id);
         });
@@ -2156,6 +2241,10 @@ Based on MOH Dress code
         return card;
       }
 
+      /**
+       * Builds a high-visibility poster sheet scaled with generous typography
+       * and large SVG icons so it fills an A4 page cleanly and legibly.
+       */
       function buildPosterSheet(unit) {
         const sheet = document.createElement("section");
         sheet.className = "poster-sheet";
@@ -2189,7 +2278,7 @@ Based on MOH Dress code
         topBar.appendChild(codeBox);
 
         const grid = document.createElement("div");
-        grid.className = "poster-roles-grid";
+        grid.className = unit.roles.length > 1 ? "poster-roles-grid two-col" : "poster-roles-grid";
 
         unit.roles.forEach((roleObj) => {
           const rCard = document.createElement("div");
@@ -2197,7 +2286,7 @@ Based on MOH Dress code
 
           const rTitle = document.createElement("div");
           rTitle.className = "poster-role-title";
-          rTitle.appendChild(createRoleIconGroup(roleObj, 24));
+          rTitle.appendChild(createRoleIconGroup(roleObj, 48));
 
           const rName = document.createElement("span");
           rName.textContent = roleObj.team;
@@ -2206,7 +2295,7 @@ Based on MOH Dress code
 
           const scrubLine = document.createElement("div");
           scrubLine.className = "poster-item-line";
-          scrubLine.appendChild(createShortSleeveScrubSvg(roleObj.team, roleObj.hex, 22));
+          scrubLine.appendChild(createShortSleeveScrubSvg(roleObj.team, roleObj.hex, 44));
           const scrubSpan = document.createElement("span");
           scrubSpan.textContent = roleObj.scrubLabel;
           scrubLine.appendChild(scrubSpan);
@@ -2215,9 +2304,9 @@ Based on MOH Dress code
           if (roleObj.hasGown) {
             const gownLine = document.createElement("div");
             gownLine.className = "poster-item-line";
-            gownLine.appendChild(createLongSleeveGownSvg(22));
+            gownLine.appendChild(createWhiteLongSleeveGownSvg(44));
             const gownSpan = document.createElement("span");
-            gownSpan.textContent = roleObj.gownLabel || "Gown";
+            gownSpan.textContent = roleObj.gownLabel || "White Gown";
             gownLine.appendChild(gownSpan);
             rCard.appendChild(gownLine);
           }
@@ -2229,7 +2318,7 @@ Based on MOH Dress code
         footer.className = "poster-footer";
 
         const footLeft = document.createElement("span");
-        footLeft.textContent = "Eka Kotebe Hospital \u2022 Professional Dress Code Standard";
+        footLeft.textContent = "Eka Kotebe Hospital \u2022 Professional Dress Code Standard (A4)";
 
         const footRight = document.createElement("span");
         footRight.textContent = `Service Unit Code: ${unit.code}`;
@@ -2345,7 +2434,7 @@ Based on MOH Dress code
       }
 
       /* =====================================================================
-         7. MODAL, PRINT & RESET CONTROLLERS
+         7. MODAL, A4 PRINT & RESET CONTROLLERS
          ===================================================================== */
       function openPosterModal(unitId) {
         const unit = SERVICE_UNITS.find((u) => u.id === unitId);
@@ -2353,7 +2442,7 @@ Based on MOH Dress code
 
         state.activeModalUnitId = unit.id;
         if (dom.posterModalTitle) {
-          dom.posterModalTitle.textContent = `Poster Preview \u2014 ${unit.name} [${unit.code}]`;
+          dom.posterModalTitle.textContent = `A4 Poster Preview \u2014 ${unit.name} [${unit.code}]`;
         }
         dom.posterModalBody.innerHTML = "";
         dom.posterModalBody.appendChild(buildPosterSheet(unit));
